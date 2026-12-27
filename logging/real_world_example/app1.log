@@ -1,0 +1,12 @@
+2026-12-27 21:04:25 - ArithmethicApp - DEBUG - Adding 10+15 = 25
+2026-12-27 21:04:25 - ArithmethicApp - DEBUG - subtract 15-10 = 5
+2026-12-27 21:04:25 - ArithmethicApp - DEBUG - multiply 10*15 = 150
+2026-12-27 21:04:25 - ArithmethicApp - DEBUG - Dividing 15/5 = 3.0
+2026-12-27 21:12:52 - ArithmeticApp - DEBUG - Adding 10 + 15 = 25
+2026-12-27 21:12:52 - ArithmeticApp - DEBUG - Subtracting 15 - 10 = 5
+2026-12-27 21:12:52 - ArithmeticApp - DEBUG - Multiplying 10 * 15 = 150
+2026-12-27 21:12:52 - ArithmeticApp - DEBUG - Dividing 15 / 5 = 3.0
+2026-12-27 21:14:41 - ArithmeticApp - DEBUG - Adding 10 + 15 = 25
+2026-12-27 21:14:41 - ArithmeticApp - DEBUG - Subtracting 15 - 10 = 5
+2026-12-27 21:14:41 - ArithmeticApp - DEBUG - Multiplying 10 * 15 = 150
+2026-12-27 21:14:41 - ArithmeticApp - ERROR - Division by zero error
